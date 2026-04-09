@@ -1,0 +1,324 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #0f0f0f, #1c1c1c);
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #e50914, #ff3c3c);
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* NAVBAR */
+nav {
+    text-align: center;
+    padding: 12px;
+    background: rgba(0,0,0,0.8);
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff3c3c;
+}
+
+/* HOME HERO */
+.container {
+    padding: 40px;
+    text-align: center;
+}
+
+.container h2 {
+    font-size: 40px;
+}
+
+.container p {
+    font-size: 18px;
+    color: #aaa;
+}
+
+.movie {
+    background: transparent;
+    width: 220px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.movie img {
+    width: 100%;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.movie:hover img {
+    transform: scale(1.1);
+    filter: brightness(0.4);
+}
+
+.movie h3, .movie p, .movie button {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.movie h3 {
+    top: 40%;
+}
+
+.movie p {
+    top: 55%;
+}
+
+.movie button {
+    top: 70%;
+}
+
+.movie:hover h3,
+.movie:hover p,
+.movie:hover button {
+    opacity: 1;
+}
+
+/* BOOKING */
+.booking {
+    max-width: 400px;
+    margin: auto;
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255,0,0,0.3);
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+/* SEATS */
+.seats {
+    display: grid;
+    grid-template-columns: repeat(6, 45px);
+    gap: 12px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.seat {
+    width: 45px;
+    height: 45px;
+    background: #333;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.seat:hover {
+    transform: scale(1.1);
+}
+
+.seat.selected {
+    background: #e50914;
+    box-shadow: 0 0 10px red;
+}
+
+.seat.booked {
+    background: #777;
+    cursor: not-allowed;
+}
+.movie {
+    position: relative;
+    width: 220px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.movie img {
+    width: 100%;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+/* OVERLAY */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    color: white;
+    opacity: 0;
+    padding: 15px;
+    transition: 0.4s;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.movie:hover img {
+    transform: scale(1.1);
+    filter: blur(2px);
+}
+
+.movie:hover .overlay {
+    opacity: 1;
+}
+
+/* description text */
+.desc {
+    font-size: 13px;
+    color: #ccc;
+    margin: 10px 0;
+}
+/* MOVIE LIST LAYOUT */
+.movies-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* ROW STYLE */
+.movie-row {
+    display: flex;
+    gap: 20px;
+    background: #1a1a1a;
+    padding: 15px;
+    border-radius: 15px;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.movie-row:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(255,0,0,0.4);
+}
+
+/* IMAGE */
+.movie-row img {
+    width: 140px;
+    border-radius: 10px;
+}
+
+/* INFO */
+.movie-info {
+    flex: 1;
+}
+
+.movie-info h3 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.movie-info p {
+    color: #ccc;
+    margin: 5px 0;
+}
+
+.price {
+    color: #ff3c3c;
+    font-weight: bold;
+    font-size: 18px;
+}
+/* HERO SECTION */
+.hero {
+    height: 80vh;
+    background: url('https://image.tmdb.org/t/p/original/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    top: 0;
+    left: 0;
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+.hero button {
+    font-size: 16px;
+}
+
+/* FEATURES SECTION */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.feature:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px rgba(255,0,0,0.4);
+}
+.food-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.food-item {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 15px;
+    width: 200px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.food-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255,0,0,0.4);
+}

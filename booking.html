@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Booking</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body onload="loadMovie()">
+
+<header>🎬 CineVerse</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="movies.html">Movies</a>
+<a href="food.html">Food 🍿</a>
+</nav>
+
+<div class="booking">
+
+<h2>Book Tickets</h2>
+
+<label>Movie</label>
+<input type="text" id="movie" readonly>
+
+<h2>Select Seats</h2>
+
+<div id="seatContainer" class="seats"></div>
+
+<p id="total">Total: ₹0</p>
+
+<button onclick="confirmBooking()">Confirm Booking</button>
+<a href="food.html">
+    <button style="margin-top:10px;">🍿 Add Snacks</button>
+</a>
+<h3>🍿 Your Snacks</h3>
+<p id="foodItems">No food selected</p>
+
+<h2 id="finalTotal">Final Total: ₹0</h2>
+</div>
+
+</body>
+</html>
